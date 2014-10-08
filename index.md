@@ -1,12 +1,18 @@
 # Repository Index
 
+* [bpkg/bats](https://github.com/bpkg/bats) - Bash Automated Testing System
 * [bpkg/bpkg](https://github.com/bpkg/bpkg) - Base bpkg library
-* [bpkg/markdown.bash](https://github.com/bpkg/markdown.bash) - A Markdown interpreter using only traditional Unix tools
-* [bpkg/bats](https://github.com/bpkg/bats) - Bats is a TAP-compliant testing framework for Bash. It provides a simple way to verify that the UNIX programs you write behave as expected.
-* [bpkg/github](https://github.com/bpkg/github) - Github API from the command line
-* [bpkg/wifi](https://github.com/bpkg/wifi) - Bash script that connects to wifi
-* [bpkg/term](https://github.com/bpkg/term) - Terminal fun written in bash inspired by clibs/term
 * [bpkg/clip](https://github.com/bpkg/clip) - Silly terminal clipboard
-* [bpkg/rtail](https://github.com/bpkg/rtail) - Easily tail a file over ssh
+* [bpkg/dbu](https://github.com/bpkg/dbu) - Upload, download, list or delete files from Dropbox
+* [bpkg/dots](https://github.com/bpkg/dots) - WIP bootstrapping library for osx & ubuntu
+* [bpkg/github](https://github.com/bpkg/github) - Github API from the command line
+* [bpkg/kernel](https://github.com/bpkg/kernel) - Easily upgrade your Linux kernel
+* [bpkg/markdown.bash](https://github.com/bpkg/markdown.bash) - A Markdown interpreter using only traditional Unix tools
+* [bpkg/nman](https://github.com/bpkg/nman) - Read the node.js core api in man page format
+* [bpkg/now.sh](https://github.com/bpkg/now.sh) - Pipeable bash script that prints current time while waiting for an input from stdin
+* [bpkg/osx-screencast](https://github.com/bpkg/osx-screencast) - Easily create a screencast on OS X in a few commands
 * [bpkg/recho](https://github.com/bpkg/recho) - Easily echo strings over ssh
-
+* [bpkg/rtail](https://github.com/bpkg/rtail) - Easily tail a file over ssh
+* [bpkg/term](https://github.com/bpkg/term) - Terminal fun written in bash inspired by clibs/term
+* [bpkg/umq](https://github.com/bpkg/umq) - tcp message pushing and receiving in bash
+* [bpkg/wifi](https://github.com/bpkg/wifi) - Bash script that connects to wifi
