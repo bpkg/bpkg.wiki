@@ -16,5 +16,5 @@
 * [bpkg/term](https://github.com/bpkg/term) - Terminal fun written in bash inspired by clibs/term
 * [bpkg/umq](https://github.com/bpkg/umq) - tcp message pushing and receiving in bash
 * [bpkg/wifi](https://github.com/bpkg/wifi) - Bash script that connects to wifi
-
 * [guille/spot](https://github.com/guille/spot) - Tiny ack-style file search utility
+* [sstephenson/bats](https://github.com/sstephenson/bats) - Bash Automated Testing System
