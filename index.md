@@ -18,3 +18,4 @@
 * [bpkg/wifi](https://github.com/bpkg/wifi) - Bash script that connects to wifi
 * [guille/spot](https://github.com/guille/spot) - Tiny ack-style file search utility
 * [sstephenson/bats](https://github.com/sstephenson/bats) - Bash Automated Testing System
+* [coderaiser/changelog.sh)(https://github.com/coderaiser/changelog.sh) - Generate changelog
