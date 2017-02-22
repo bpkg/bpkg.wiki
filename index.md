@@ -20,3 +20,4 @@
 * [sstephenson/bats](https://github.com/sstephenson/bats) - Bash Automated Testing System
 * [coderaiser/changelog.sh](https://github.com/coderaiser/changelog.sh) - Generate changelog
 * [rylnd/shpec](https://github.com/rylnd/shpec) - Test your shell scripts
+* [pepa65/bash-tldr-client](https://github.com/pepa65/bash-tldr-client) - A fully-functional bash client for the tldr project, providing poignant examples of terminal commands
