@@ -24,3 +24,8 @@
 * [lohn/md2gopher](https://github.com/Lohn/md2gopher) - Bash compatible AWK script to convert Markdown files to 70 cols Gopher Holes
 * [lohn/md2gemini](https://github.com/Lohn/md2gemini) - Bash compatible AWK script to convert Markdown files to Gemini Capsules
 * [lohn/md2html](https://github.com/Lohn/md2html) - Bash compatible AWK script to convert Markdown files to HTML
+* [lohn/httplib](https://github.com/Lohn/httplib) - A pure Shell library to use in CGI scripts (based on bashlib)
+* [lohn/cgibashopts](https://github.com/Lohn/cgibashopts) - CGI BASH options parsing
+* [lohn/txt2regex](https://github.com/Lohn/txt2regex) - Regular expression wizard for the command line
+* [lohn/urldecode](https://github.com/Lohn/urldecode) - Decode URL data
+* [lohn/urlencode](https://github.com/Lohn/urlencode) - Encode URL data
