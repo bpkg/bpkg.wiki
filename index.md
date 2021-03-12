@@ -21,4 +21,4 @@
 * [coderaiser/changelog.sh](https://github.com/coderaiser/changelog.sh) - Generate changelog
 * [rylnd/shpec](https://github.com/rylnd/shpec) - Test your shell scripts
 * [pepa65/tldr](https://github.com/pepa65/bash-tldr-client) - Bash client for tldr: community driven man-by-example
-* [lohn/md2gopher](https://lo.hn) - Bash compatible AWK script to convert Markdown files do 70 cols Gopher Holes
+* [lohn/md2gopher](https://github.com/Lohn/md2gopher) - Bash compatible AWK script to convert Markdown files do 70 cols Gopher Holes
