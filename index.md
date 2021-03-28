@@ -1,6 +1,8 @@
 # Repository Index
 
+<!-- newer version found below:
 * [bpkg/bats](https://github.com/bpkg/bats) - Bash Automated Testing System
+-->
 * [bpkg/bpkg](https://github.com/bpkg/bpkg) - Base bpkg library
 * [bpkg/clip](https://github.com/bpkg/clip) - Silly terminal clipboard
 * [bpkg/dbu](https://github.com/bpkg/dbu) - Upload, download, list or delete files from Dropbox
