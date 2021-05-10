@@ -18,7 +18,7 @@
 * [bpkg/wifi](https://github.com/bpkg/wifi) - Bash script that connects to wifi
 * [coderaiser/changelog.sh](https://github.com/coderaiser/changelog.sh) - Generate changelog
 * [guille/spot](https://github.com/guille/spot) - Tiny ack-style file search utility
-* [kirtfitzpatrick/chap](https://github.com/kirtfitzpatrick/chap) - Utility methods for writing scripts for humans
+* [kirtfitzpatrick/chap](https://github.com/kirtfitzpatrick/chap) - Scripting commands for humans
 * [lohn/cgibashopts](https://github.com/Lohn/cgibashopts) - CGI BASH options parsing
 * [lohn/httplib](https://github.com/Lohn/httplib) - A pure Shell library to use in CGI scripts (based on bashlib)
 * [lohn/md2gemini](https://github.com/Lohn/md2gemini) - Bash compatible AWK script to convert Markdown files to Gemini Capsules
