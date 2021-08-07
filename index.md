@@ -29,3 +29,4 @@
 * [lohn/urlencode](https://github.com/Lohn/urlencode) - Encode URL data
 * [pepa65/tldr](https://github.com/pepa65/bash-tldr-client) - Bash client for tldr: community driven man-by-example
 * [rylnd/shpec](https://github.com/rylnd/shpec) - Test your shell scripts
+* [jasperes/bash-yaml](https://github.com/lohn/bash-yaml) - Read a yaml file and create variables in bash
